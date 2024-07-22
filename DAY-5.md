@@ -1,5 +1,5 @@
 # DAY 5
-## AES encryption and decrryption
+## AES encryption and decryption
 
 STEP 1:Open the browser and search for AES encryption and Decryption.
 
