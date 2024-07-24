@@ -1,5 +1,5 @@
 # DAY 7
-##DNS server configuration in Cisko Packet Tracer
+## DNS server configuration in Cisko Packet Tracer
 
 Now let’s configure a DNS server in Packet Tracer.
 
