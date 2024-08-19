@@ -49,7 +49,9 @@ pm2 start index.js
 ![Screenshot 2024-08-19 104913](https://github.com/user-attachments/assets/2d2e95a5-22dd-49a5-a241-570921554ad0)
 
 STEP 8: Then open our [localhost](http://localhost:22533/) in browser with 22533 port.
+
 STEP 9: As we set our username admin and password reshma2005 we fill it and click on login.
+
 STEP 10: We are successfully logged in.
 Now we are in control. We need to open the APK builder tab.
 
